@@ -1,0 +1,5 @@
+mediapipe==0.10.15
+opencv-python==4.10.0.84
+pyautogui==0.9.54
+numpy==1.26.4
+rumps>=0.4.0
